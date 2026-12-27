@@ -1,0 +1,17 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'org.omnix.spacecoreprobe'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'org.omnix.spacecoreprobe'
+        minSdk 26
+        targetSdk 28
+        versionCode 2
+        versionName '0.2-safe-start'
+    }
+}
+
+dependencies {
+    implementation files('libs/SpaceCore-SDK.aar')
+}
